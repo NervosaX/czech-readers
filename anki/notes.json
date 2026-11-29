@@ -369,5 +369,173 @@
   "sentence": "Liška běží **přes** cestu.",
   "en": "A fox runs across the road.",
   "note": "přes = across, over"
+ },
+ {
+  "id": "chci",
+  "form": "chci",
+  "sentence": "Dnes večer **chci** jenom pizzu a klid.",
+  "en": "Tonight I just want pizza and peace.",
+  "note": "chtít: chci, chceš, chce = I want"
+ },
+ {
+  "id": "udělat",
+  "form": "udělat",
+  "sentence": "Kdo **udělal** tu díru v plotě? Pes!",
+  "en": "Who made that hole in the fence? The dog!",
+  "note": "udělat = to do / make (done once)"
+ },
+ {
+  "id": "říká",
+  "form": "říká",
+  "sentence": "Míša **říká**, že je zima. Já říkám, že ne.",
+  "en": "Míša says it's cold. I say it isn't.",
+  "note": "říkat = to say (again and again)"
+ },
+ {
+  "id": "dostal",
+  "form": "dostal",
+  "sentence": "K narozeninám jsem **dostal** ponožky. Zase.",
+  "en": "For my birthday I got socks. Again.",
+  "note": "dostat = to get, receive"
+ },
+ {
+  "id": "potřebuju",
+  "form": "potřebuju",
+  "sentence": "**Potřebuju** kávu, ne další meeting.",
+  "en": "I need coffee, not another meeting.",
+  "note": "potřebovat = to need"
+ },
+ {
+  "id": "nech",
+  "form": "nech",
+  "sentence": "**Nech** ten dort, to je pro hosty!",
+  "en": "Leave that cake, it's for the guests!",
+  "note": "nechat = to leave, let"
+ },
+ {
+  "id": "mluví",
+  "form": "mluví",
+  "sentence": "Pes **mluví** jenom když chce jídlo.",
+  "en": "The dog only talks when he wants food.",
+  "note": "mluvit = to speak, talk"
+ },
+ {
+  "id": "vypadáš",
+  "form": "vypadáš",
+  "sentence": "**Vypadáš** unaveně. Spal jsi vůbec?",
+  "en": "You look tired. Did you even sleep?",
+  "note": "vypadat = to look (like)"
+ },
+ {
+  "id": "zůstaň",
+  "form": "zůstaň",
+  "sentence": "Prší. **Zůstaň** doma a čti.",
+  "en": "It's raining. Stay home and read.",
+  "note": "zůstat = to stay"
+ },
+ {
+  "id": "pomoct",
+  "form": "pomoct",
+  "sentence": "Můžeš mi **pomoct** s tou těžkou taškou?",
+  "en": "Can you help me with that heavy bag?",
+  "note": "pomoct / pomoci = to help"
+ },
+ {
+  "id": "znáš",
+  "form": "znáš",
+  "sentence": "**Znáš** někoho, kdo umí opravit střechu?",
+  "en": "Do you know someone who can fix a roof?",
+  "note": "znát = to know (a person, a thing)"
+ },
+ {
+  "id": "pořád",
+  "form": "pořád",
+  "sentence": "Ten soused **pořád** seká trávu. Pořád!",
+  "en": "That neighbour is always mowing the lawn. Always!",
+  "note": "pořád = still, all the time"
+ },
+ {
+  "id": "hned",
+  "form": "hned",
+  "sentence": "Přijď **hned**, polévka je hotová!",
+  "en": "Come right now, the soup's ready!",
+  "note": "hned = straight away"
+ },
+ {
+  "id": "přestaň",
+  "form": "přestaň",
+  "sentence": "**Přestaň** se smát, to není k smíchu!",
+  "en": "Stop laughing, it's not funny!",
+  "note": "přestat = to stop"
+ },
+ {
+  "id": "líbí",
+  "form": "líbí",
+  "sentence": "Ta nová zahrada se mi moc **líbí**.",
+  "en": "I really like the new garden.",
+  "note": "líbit se = to be pleasing (mi se líbí = I like)"
+ },
+ {
+  "id": "drž",
+  "form": "drž",
+  "sentence": "**Drž** ten žebřík, prosím, ať nespadnu.",
+  "en": "Hold the ladder, please, so I don't fall.",
+  "note": "držet = to hold"
+ },
+ {
+  "id": "hledám",
+  "form": "hledám",
+  "sentence": "**Hledám** klíče už půl hodiny.",
+  "en": "I've been looking for my keys for half an hour.",
+  "note": "hledat = to look for"
+ },
+ {
+  "id": "pamatuješ",
+  "form": "pamatuješ",
+  "sentence": "**Pamatuješ** si, kde jsme nechali auto?",
+  "en": "Do you remember where we left the car?",
+  "note": "pamatovat si = to remember"
+ },
+ {
+  "id": "otevři",
+  "form": "otevři",
+  "sentence": "**Otevři** okno, je tady horko.",
+  "en": "Open the window, it's hot in here.",
+  "note": "otevřít = to open"
+ },
+ {
+  "id": "najednou",
+  "form": "najednou",
+  "sentence": "Bylo ticho. A **najednou** – kočka na stole!",
+  "en": "It was quiet. And suddenly – cat on the table!",
+  "note": "najednou = suddenly"
+ },
+ {
+  "id": "venku",
+  "form": "venku",
+  "sentence": "**Venku** je zima, ale v kuchyni je teplo.",
+  "en": "It's cold outside, but warm in the kitchen.",
+  "note": "venku = outside (where); ven = out (where to)"
+ },
+ {
+  "id": "daleko",
+  "form": "daleko",
+  "sentence": "Melbourne je hodně **daleko** od Prahy.",
+  "en": "Melbourne is a long way from Prague.",
+  "note": "daleko = far"
+ },
+ {
+  "id": "všude",
+  "form": "všude",
+  "sentence": "Po večeři byly drobky **všude**.",
+  "en": "After dinner there were crumbs everywhere.",
+  "note": "všude = everywhere"
+ },
+ {
+  "id": "kousek",
+  "form": "kousek",
+  "sentence": "Jenom jeden **kousek** čokolády. Jenom jeden...",
+  "en": "Just one piece of chocolate. Just one...",
+  "note": "kousek = a bit, a piece"
  }
 ]
