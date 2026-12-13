@@ -537,5 +537,131 @@
   "sentence": "Jenom jeden **kousek** čokolády. Jenom jeden...",
   "en": "Just one piece of chocolate. Just one...",
   "note": "kousek = a bit, a piece"
+ },
+ {
+  "id": "musím",
+  "form": "musím",
+  "sentence": "**Musím** jít spát, zítra mám trénink.",
+  "en": "I have to go to sleep, I've got training tomorrow.",
+  "note": "muset: musím, musíš, musí = must, have to"
+ },
+ {
+  "id": "myslím",
+  "form": "myslím",
+  "sentence": "**Myslím**, že kočka zase snědla moji večeři.",
+  "en": "I think the cat ate my dinner again.",
+  "note": "myslet = to think"
+ },
+ {
+  "id": "věc",
+  "form": "věc",
+  "sentence": "Na stole je moc **věcí**. Kde jsou klíče?",
+  "en": "There are too many things on the table. Where are the keys?",
+  "note": "věc = thing"
+ },
+ {
+  "id": "vrátím se",
+  "form": "vrátím se",
+  "sentence": "**Vrátím se** za hodinu, nezačínejte bez mě!",
+  "en": "I'll be back in an hour, don't start without me!",
+  "note": "vrátit se = to come back"
+ },
+ {
+  "id": "počkej",
+  "form": "počkej",
+  "sentence": "**Počkej**, ještě si vezmu bundu.",
+  "en": "Wait, I'll just grab my jacket.",
+  "note": "počkat = to wait (once)"
+ },
+ {
+  "id": "nevěřím",
+  "form": "nevěřím",
+  "sentence": "**Nevěřím** mu. Říká, že umí vařit.",
+  "en": "I don't believe him. He says he can cook.",
+  "note": "věřit = to believe, trust"
+ },
+ {
+  "id": "jiný",
+  "form": "jiný",
+  "sentence": "Tahle káva je moc slabá. Máte **jinou**?",
+  "en": "This coffee is too weak. Do you have another one?",
+  "note": "jiný = other, different"
+ },
+ {
+  "id": "jedeme",
+  "form": "jedeme",
+  "sentence": "Zítra **jedeme** k moři. Konečně!",
+  "en": "Tomorrow we're going to the sea. Finally!",
+  "note": "jet = to go (by vehicle); jdeme = on foot"
+ },
+ {
+  "id": "brzy",
+  "form": "brzy",
+  "sentence": "Musím vstávat **brzy**. Moc brzy.",
+  "en": "I have to get up early. Too early.",
+  "note": "brzy = soon, early"
+ },
+ {
+  "id": "odešel",
+  "form": "odešel",
+  "sentence": "Host **odešel** a nechal tady deštník.",
+  "en": "The guest left and left his umbrella here.",
+  "note": "odejít = to leave, go away"
+ },
+ {
+  "id": "zjistil",
+  "form": "zjistil",
+  "sentence": "Až doma jsem **zjistil**, že nemám mléko.",
+  "en": "Only at home did I find out I had no milk.",
+  "note": "zjistit = to find out"
+ },
+ {
+  "id": "zapomněl",
+  "form": "zapomněl",
+  "sentence": "Zase jsem **zapomněl**, kam jsem dal telefon.",
+  "en": "I forgot again where I put my phone.",
+  "note": "zapomenout = to forget"
+ },
+ {
+  "id": "dokud",
+  "form": "dokud",
+  "sentence": "Nejdeme ven, **dokud** prší.",
+  "en": "We're not going out while it's raining.",
+  "note": "dokud = while, as long as (dokud ne = until)"
+ },
+ {
+  "id": "zmizel",
+  "form": "zmizel",
+  "sentence": "Dort byl na stole. Teď **zmizel**. Kde je pes?",
+  "en": "The cake was on the table. Now it's vanished. Where's the dog?",
+  "note": "zmizet = to disappear"
+ },
+ {
+  "id": "lže",
+  "form": "lže",
+  "sentence": "Pes **lže**. Má na nose čokoládu.",
+  "en": "The dog is lying. He's got chocolate on his nose.",
+  "note": "lhát: lžu, lžeš, lže = to lie"
+ },
+ {
+  "id": "hodil",
+  "form": "hodil",
+  "sentence": "Kluk **hodil** míč přes plot. Zase.",
+  "en": "The boy threw the ball over the fence. Again.",
+  "note": "hodit = to throw"
+ },
+ {
+  "id": "tentokrát",
+  "form": "tentokrát",
+  "sentence": "**Tentokrát** jsem nic nezapomněl!",
+  "en": "This time I didn't forget anything!",
+  "note": "tentokrát = this time"
+ },
+ {
+  "id": "ticho",
+  "form": "ticho",
+  "sentence": "Děti spí. Konečně je **ticho**.",
+  "en": "The kids are asleep. Finally it's quiet.",
+  "note": "ticho = silence, quiet"
  }
 ]
