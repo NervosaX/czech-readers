@@ -38,15 +38,15 @@
    "stage": 2,
    "story": "Josef Čapek - Pejsek a kočička (loose retellings)",
    "status": "in progress",
-   "readers": "s02/003, 006-008, 014, 016",
-   "note": "Done: floor, cake, torn trousers, letter to the children, proud nightshirt. Next: other episodes (e.g. how they celebrated 28. října, the dolls' quarrel)."
+   "readers": "s02/003, 006-008, 014, 016, 023",
+   "note": "Done: Christmas (new trousers/nightshirt), floor, cake, torn trousers, letter to the children, proud nightshirt. Next: other episodes (e.g. how they celebrated 28. října, the dolls' quarrel)."
   },
   {
    "stage": 2,
    "story": "Erben tales",
    "status": "in progress",
-   "readers": "s02/002, 004-005, 009-013, 015, 017-019",
-   "note": "Done: Hrnečku vař, Otesánek, Smolíček, Dvanáct měsíčků, Zlatovláska (all dark endings kept). Next candidates: Dlouhý Široký a Bystrozraký, Pták Ohnivák, Vodník."
+   "readers": "s02/002, 004-005, 009-013, 015, 017-019, 020-022, 024-026",
+   "note": "Done: Hrnečku vař, Otesánek, Smolíček, Dvanáct měsíčků, Zlatovláska, Dlouhý Široký a Bystrozraký. Next candidates: Pták Ohnivák, Vodník, Sůl nad zlato."
   },
   {
    "stage": 1,
@@ -762,7 +762,15 @@
   "Budulínka",
   "Budulínkovi",
   "Budulínku",
+  "Bystrozrakého",
+  "Bystrozrakému",
+  "Bystrozraký",
+  "Bystrozrakým",
   "Bzzz",
+  "Dlouhého",
+  "Dlouhému",
+  "Dlouhý",
+  "Dlouhým",
   "Holena",
   "Holeno",
   "Holenu",
@@ -814,7 +822,15 @@
   "Zlatovlásky",
   "ach",
   "au",
+  "bystrozrakého",
+  "bystrozrakému",
+  "bystrozraký",
+  "bystrozrakým",
   "bzzz",
+  "dlouhého",
+  "dlouhému",
+  "dlouhý",
+  "dlouhým",
   "grrr",
   "ha",
   "ham",
@@ -835,7 +851,20 @@
   "parůžku",
   "past",
   "tense",
+  "Černokněžník",
   "čas",
+  "černokněžník",
+  "černokněžníka",
+  "černokněžníkem",
+  "černokněžníkovi",
+  "Širokého",
+  "Širokému",
+  "Široký",
+  "Širokým",
+  "širokého",
+  "širokému",
+  "široký",
+  "širokým",
   "ťuk",
   "žbluňk"
  ],
@@ -874,7 +903,14 @@
   "s02/016 - Pyšná noční košilka.txt",
   "s02/017 - Zlatovláska a zvířata.txt",
   "s02/018 - Tři věci.txt",
-  "s02/019 - Živá a mrtvá voda.txt"
+  "s02/019 - Živá a mrtvá voda.txt",
+  "s02/020 - Dvanáct obrazů.txt",
+  "s02/021 - Dlouhý a Široký.txt",
+  "s02/022 - Bystrozraký.txt",
+  "s02/023 - Vánoce u pejska a kočičky.txt",
+  "s02/024 - První noc.txt",
+  "s02/025 - Druhá noc.txt",
+  "s02/026 - Třetí noc.txt"
  ],
  "words": {
   "dědeček": {
@@ -886,21 +922,21 @@
   },
   "hodný": {
    "first_episode": "s01/001",
-   "total_uses": 29,
+   "total_uses": 31,
    "recent_uses": 1,
    "lingq_status": "familiar",
    "needs_review": false
   },
   "jablko": {
    "first_episode": "s01/001",
-   "total_uses": 36,
-   "recent_uses": 0,
+   "total_uses": 38,
+   "recent_uses": 2,
    "lingq_status": "known",
    "needs_review": false
   },
   "jenom": {
    "first_episode": "s01/001",
-   "total_uses": 52,
+   "total_uses": 63,
    "recent_uses": 6,
    "lingq_status": "new1",
    "needs_review": false
@@ -928,22 +964,22 @@
   },
   "nikdo": {
    "first_episode": "s01/001",
-   "total_uses": 42,
-   "recent_uses": 4,
+   "total_uses": 48,
+   "recent_uses": 5,
    "lingq_status": "familiar",
    "needs_review": false
   },
   "někdo": {
    "first_episode": "s01/001",
-   "total_uses": 11,
-   "recent_uses": 0,
+   "total_uses": 13,
+   "recent_uses": 1,
    "lingq_status": "familiar",
    "needs_review": false
   },
   "otevřít": {
    "first_episode": "s01/001",
-   "total_uses": 41,
-   "recent_uses": 2,
+   "total_uses": 47,
+   "recent_uses": 5,
    "lingq_status": "new1",
    "needs_review": false
   },
@@ -956,15 +992,15 @@
   },
   "trocha": {
    "first_episode": "s01/001",
-   "total_uses": 35,
-   "recent_uses": 4,
+   "total_uses": 42,
+   "recent_uses": 6,
    "lingq_status": "new1",
    "needs_review": false
   },
   "chléb": {
    "first_episode": "s01/002",
    "total_uses": 16,
-   "recent_uses": 2,
+   "recent_uses": 0,
    "lingq_status": "known",
    "needs_review": false
   },
@@ -984,29 +1020,29 @@
   },
   "sedět": {
    "first_episode": "s01/002",
-   "total_uses": 27,
-   "recent_uses": 2,
+   "total_uses": 36,
+   "recent_uses": 9,
    "lingq_status": "new1",
    "needs_review": false
   },
   "zase": {
    "first_episode": "s01/002",
-   "total_uses": 28,
+   "total_uses": 33,
    "recent_uses": 3,
    "lingq_status": "familiar",
    "needs_review": false
   },
   "zítra": {
    "first_episode": "s01/002",
-   "total_uses": 8,
-   "recent_uses": 0,
+   "total_uses": 9,
+   "recent_uses": 1,
    "lingq_status": "familiar",
    "needs_review": false
   },
   "běžet": {
    "first_episode": "s01/003",
-   "total_uses": 33,
-   "recent_uses": 0,
+   "total_uses": 35,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": false
   },
@@ -1019,15 +1055,15 @@
   },
   "křičet": {
    "first_episode": "s01/003",
-   "total_uses": 18,
-   "recent_uses": 1,
+   "total_uses": 20,
+   "recent_uses": 2,
    "lingq_status": "new1",
    "needs_review": false
   },
   "lepšit": {
    "first_episode": "s01/003",
    "total_uses": 4,
-   "recent_uses": 1,
+   "recent_uses": 0,
    "lingq_status": "familiar",
    "needs_review": false
   },
@@ -1047,36 +1083,36 @@
   },
   "odpovídat": {
    "first_episode": "s01/003",
-   "total_uses": 1,
-   "recent_uses": 0,
+   "total_uses": 2,
+   "recent_uses": 1,
    "lingq_status": "familiar",
    "needs_review": false
   },
   "otevřený": {
    "first_episode": "s01/003",
-   "total_uses": 2,
-   "recent_uses": 0,
+   "total_uses": 4,
+   "recent_uses": 2,
    "lingq_status": "new1",
    "needs_review": true
   },
   "pláč": {
    "first_episode": "s01/003",
-   "total_uses": 10,
-   "recent_uses": 0,
+   "total_uses": 11,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
   "rychle": {
    "first_episode": "s01/003",
-   "total_uses": 27,
-   "recent_uses": 0,
+   "total_uses": 29,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": false
   },
   "daleko": {
    "first_episode": "s01/004",
-   "total_uses": 16,
-   "recent_uses": 1,
+   "total_uses": 22,
+   "recent_uses": 4,
    "lingq_status": "new1",
    "needs_review": false
   },
@@ -1096,8 +1132,8 @@
   },
   "podívat": {
    "first_episode": "s01/004",
-   "total_uses": 34,
-   "recent_uses": 7,
+   "total_uses": 54,
+   "recent_uses": 15,
    "lingq_status": "familiar",
    "needs_review": false
   },
@@ -1117,22 +1153,22 @@
   },
   "přijít": {
    "first_episode": "s01/004",
-   "total_uses": 43,
-   "recent_uses": 14,
+   "total_uses": 56,
+   "recent_uses": 13,
    "lingq_status": "new1",
    "needs_review": false
   },
   "tam": {
    "first_episode": "s01/004",
-   "total_uses": 35,
-   "recent_uses": 6,
+   "total_uses": 54,
+   "recent_uses": 13,
    "lingq_status": "new1",
    "needs_review": false
   },
   "ven": {
    "first_episode": "s01/004",
-   "total_uses": 28,
-   "recent_uses": 2,
+   "total_uses": 31,
+   "recent_uses": 3,
    "lingq_status": "familiar",
    "needs_review": false
   },
@@ -1145,7 +1181,7 @@
   },
   "čekat": {
    "first_episode": "s01/004",
-   "total_uses": 17,
+   "total_uses": 19,
    "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": false
@@ -1159,15 +1195,15 @@
   },
   "bez": {
    "first_episode": "s01/005",
-   "total_uses": 15,
+   "total_uses": 20,
    "recent_uses": 3,
    "lingq_status": "new1",
    "needs_review": false
   },
   "hodně": {
    "first_episode": "s01/005",
-   "total_uses": 26,
-   "recent_uses": 4,
+   "total_uses": 29,
+   "recent_uses": 1,
    "lingq_status": "familiar",
    "needs_review": false
   },
@@ -1187,17 +1223,17 @@
   },
   "táhnout": {
    "first_episode": "s01/005",
-   "total_uses": 33,
+   "total_uses": 35,
    "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": false
   },
   "venku": {
    "first_episode": "s01/005",
-   "total_uses": 11,
-   "recent_uses": 0,
+   "total_uses": 12,
+   "recent_uses": 1,
    "lingq_status": "new1",
-   "needs_review": true
+   "needs_review": false
   },
   "vnučka": {
    "first_episode": "s01/005",
@@ -1209,14 +1245,14 @@
   "volat": {
    "first_episode": "s01/005",
    "total_uses": 13,
-   "recent_uses": 4,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": false
   },
   "zahrada": {
    "first_episode": "s01/005",
    "total_uses": 35,
-   "recent_uses": 4,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": false
   },
@@ -1243,22 +1279,22 @@
   },
   "dívat": {
    "first_episode": "s01/006",
-   "total_uses": 45,
-   "recent_uses": 4,
+   "total_uses": 65,
+   "recent_uses": 17,
    "lingq_status": "familiar",
    "needs_review": false
   },
   "kam": {
    "first_episode": "s01/006",
-   "total_uses": 8,
+   "total_uses": 9,
    "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
   "ležet": {
    "first_episode": "s01/006",
-   "total_uses": 29,
-   "recent_uses": 4,
+   "total_uses": 34,
+   "recent_uses": 5,
    "lingq_status": "new1",
    "needs_review": false
   },
@@ -1271,8 +1307,8 @@
   },
   "ptát": {
    "first_episode": "s01/006",
-   "total_uses": 2,
-   "recent_uses": 0,
+   "total_uses": 3,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -1285,15 +1321,15 @@
   },
   "teplo": {
    "first_episode": "s01/006",
-   "total_uses": 10,
-   "recent_uses": 0,
+   "total_uses": 12,
+   "recent_uses": 2,
    "lingq_status": "new1",
-   "needs_review": true
+   "needs_review": false
   },
   "teplý": {
    "first_episode": "s01/006",
-   "total_uses": 13,
-   "recent_uses": 0,
+   "total_uses": 14,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": false
   },
@@ -1306,15 +1342,15 @@
   },
   "vlas": {
    "first_episode": "s01/006",
-   "total_uses": 8,
-   "recent_uses": 5,
+   "total_uses": 11,
+   "recent_uses": 1,
    "lingq_status": "familiar",
    "needs_review": false
   },
   "kouzelný": {
    "first_episode": "s01/007",
    "total_uses": 6,
-   "recent_uses": 1,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -1341,8 +1377,8 @@
   },
   "opravdu": {
    "first_episode": "s01/007",
-   "total_uses": 12,
-   "recent_uses": 1,
+   "total_uses": 13,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": false
   },
@@ -1362,8 +1398,8 @@
   },
   "smát": {
    "first_episode": "s01/007",
-   "total_uses": 29,
-   "recent_uses": 1,
+   "total_uses": 32,
+   "recent_uses": 2,
    "lingq_status": "new1",
    "needs_review": false
   },
@@ -1376,49 +1412,49 @@
   },
   "důl": {
    "first_episode": "s01/008",
-   "total_uses": 9,
-   "recent_uses": 2,
+   "total_uses": 14,
+   "recent_uses": 5,
    "lingq_status": "familiar",
    "needs_review": false
   },
   "kuchař": {
    "first_episode": "s01/008",
-   "total_uses": 11,
-   "recent_uses": 0,
+   "total_uses": 13,
+   "recent_uses": 2,
    "lingq_status": "known",
    "needs_review": false
   },
   "padat": {
    "first_episode": "s01/008",
    "total_uses": 10,
-   "recent_uses": 1,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "smět": {
    "first_episode": "s01/008",
    "total_uses": 6,
-   "recent_uses": 2,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "vzít": {
    "first_episode": "s01/008",
-   "total_uses": 35,
-   "recent_uses": 9,
+   "total_uses": 55,
+   "recent_uses": 15,
    "lingq_status": "new1",
    "needs_review": false
   },
   "zpívat": {
    "first_episode": "s01/008",
-   "total_uses": 11,
-   "recent_uses": 0,
+   "total_uses": 12,
+   "recent_uses": 1,
    "lingq_status": "new1",
-   "needs_review": true
+   "needs_review": false
   },
   "zámek": {
    "first_episode": "s01/008",
-   "total_uses": 27,
+   "total_uses": 42,
    "recent_uses": 10,
    "lingq_status": "new1",
    "needs_review": false
@@ -1481,7 +1517,7 @@
   },
   "spolu": {
    "first_episode": "s01/009",
-   "total_uses": 14,
+   "total_uses": 17,
    "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": false
@@ -1503,14 +1539,14 @@
   "vždycky": {
    "first_episode": "s01/009",
    "total_uses": 9,
-   "recent_uses": 3,
+   "recent_uses": 0,
    "lingq_status": "familiar",
    "needs_review": false
   },
   "hlas": {
    "first_episode": "s01/010",
-   "total_uses": 33,
-   "recent_uses": 6,
+   "total_uses": 34,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": false
   },
@@ -1586,10 +1622,10 @@
   },
   "zlý": {
    "first_episode": "s01/010",
-   "total_uses": 11,
-   "recent_uses": 1,
+   "total_uses": 17,
+   "recent_uses": 4,
    "lingq_status": "new1",
-   "needs_review": true
+   "needs_review": false
   },
   "břicho": {
    "first_episode": "s01/011",
@@ -1600,8 +1636,8 @@
   },
   "celý": {
    "first_episode": "s01/011",
-   "total_uses": 34,
-   "recent_uses": 7,
+   "total_uses": 50,
+   "recent_uses": 11,
    "lingq_status": "new1",
    "needs_review": false
   },
@@ -1635,8 +1671,8 @@
   },
   "chytrý": {
    "first_episode": "s01/012",
-   "total_uses": 4,
-   "recent_uses": 2,
+   "total_uses": 5,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -1649,10 +1685,10 @@
   },
   "slyšet": {
    "first_episode": "s01/012",
-   "total_uses": 11,
+   "total_uses": 16,
    "recent_uses": 5,
    "lingq_status": "new1",
-   "needs_review": true
+   "needs_review": false
   },
   "sýr": {
    "first_episode": "s01/012",
@@ -1684,8 +1720,8 @@
   },
   "kdyby": {
    "first_episode": "s01/013",
-   "total_uses": 5,
-   "recent_uses": 3,
+   "total_uses": 7,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -1698,8 +1734,8 @@
   },
   "přes": {
    "first_episode": "s01/013",
-   "total_uses": 16,
-   "recent_uses": 3,
+   "total_uses": 27,
+   "recent_uses": 11,
    "lingq_status": "new1",
    "needs_review": false
   },
@@ -1712,15 +1748,15 @@
   },
   "zlato": {
    "first_episode": "s01/013",
-   "total_uses": 4,
-   "recent_uses": 3,
+   "total_uses": 7,
+   "recent_uses": 2,
    "lingq_status": "familiar",
    "needs_review": false
   },
   "šat": {
    "first_episode": "s01/013",
-   "total_uses": 2,
-   "recent_uses": 0,
+   "total_uses": 4,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -1733,8 +1769,8 @@
   },
   "pokoj": {
    "first_episode": "s01/014",
-   "total_uses": 7,
-   "recent_uses": 1,
+   "total_uses": 10,
+   "recent_uses": 3,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -1747,8 +1783,8 @@
   },
   "studený": {
    "first_episode": "s01/014",
-   "total_uses": 6,
-   "recent_uses": 0,
+   "total_uses": 8,
+   "recent_uses": 2,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -1761,21 +1797,21 @@
   },
   "tma": {
    "first_episode": "s01/014",
-   "total_uses": 4,
-   "recent_uses": 0,
+   "total_uses": 6,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
   "bát": {
    "first_episode": "s01/015",
-   "total_uses": 7,
-   "recent_uses": 0,
+   "total_uses": 10,
+   "recent_uses": 3,
    "lingq_status": "new1",
    "needs_review": true
   },
   "bílý": {
    "first_episode": "s01/015",
-   "total_uses": 12,
+   "total_uses": 20,
    "recent_uses": 6,
    "lingq_status": "new1",
    "needs_review": false
@@ -1796,22 +1832,22 @@
   },
   "hora": {
    "first_episode": "s01/015",
-   "total_uses": 10,
-   "recent_uses": 3,
+   "total_uses": 27,
+   "recent_uses": 14,
    "lingq_status": "new1",
-   "needs_review": true
+   "needs_review": false
   },
   "hořet": {
    "first_episode": "s01/015",
-   "total_uses": 10,
-   "recent_uses": 0,
+   "total_uses": 12,
+   "recent_uses": 2,
    "lingq_status": "new1",
-   "needs_review": true
+   "needs_review": false
   },
   "meč": {
    "first_episode": "s01/015",
-   "total_uses": 3,
-   "recent_uses": 0,
+   "total_uses": 6,
+   "recent_uses": 2,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -1824,15 +1860,15 @@
   },
   "oheň": {
    "first_episode": "s01/015",
-   "total_uses": 24,
-   "recent_uses": 0,
+   "total_uses": 26,
+   "recent_uses": 2,
    "lingq_status": "new1",
    "needs_review": false
   },
   "voják": {
    "first_episode": "s01/015",
-   "total_uses": 2,
-   "recent_uses": 0,
+   "total_uses": 4,
+   "recent_uses": 2,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -1894,22 +1930,22 @@
   },
   "nahoru": {
    "first_episode": "s02/001",
-   "total_uses": 3,
-   "recent_uses": 0,
+   "total_uses": 6,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
   "najednou": {
    "first_episode": "s02/001",
-   "total_uses": 7,
-   "recent_uses": 2,
+   "total_uses": 10,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
   "nejdříve": {
    "first_episode": "s02/001",
-   "total_uses": 3,
-   "recent_uses": 2,
+   "total_uses": 4,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -1922,29 +1958,29 @@
   },
   "pila": {
    "first_episode": "s02/001",
-   "total_uses": 2,
-   "recent_uses": 0,
+   "total_uses": 4,
+   "recent_uses": 2,
    "lingq_status": "new1",
    "needs_review": true
   },
   "had": {
    "first_episode": "s02/002",
-   "total_uses": 1,
-   "recent_uses": 0,
+   "total_uses": 2,
+   "recent_uses": 1,
    "lingq_status": "familiar",
    "needs_review": false
   },
   "hned": {
    "first_episode": "s02/002",
-   "total_uses": 17,
-   "recent_uses": 6,
+   "total_uses": 21,
+   "recent_uses": 4,
    "lingq_status": "new1",
    "needs_review": false
   },
   "hrnec": {
    "first_episode": "s02/002",
-   "total_uses": 26,
-   "recent_uses": 0,
+   "total_uses": 29,
+   "recent_uses": 3,
    "lingq_status": "new1",
    "needs_review": false
   },
@@ -1972,7 +2008,7 @@
   "pamatovat": {
    "first_episode": "s02/002",
    "total_uses": 3,
-   "recent_uses": 1,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -1985,15 +2021,15 @@
   },
   "plakat": {
    "first_episode": "s02/002",
-   "total_uses": 10,
-   "recent_uses": 2,
+   "total_uses": 11,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
   "přestat": {
    "first_episode": "s02/002",
-   "total_uses": 8,
-   "recent_uses": 1,
+   "total_uses": 9,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -2006,8 +2042,8 @@
   },
   "správný": {
    "first_episode": "s02/002",
-   "total_uses": 2,
-   "recent_uses": 0,
+   "total_uses": 3,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -2020,10 +2056,10 @@
   },
   "všude": {
    "first_episode": "s02/002",
-   "total_uses": 11,
-   "recent_uses": 0,
+   "total_uses": 14,
+   "recent_uses": 3,
    "lingq_status": "new1",
-   "needs_review": true
+   "needs_review": false
   },
   "went": {
    "first_episode": "s02/002",
@@ -2042,7 +2078,7 @@
   "řeknout": {
    "first_episode": "s02/002",
    "total_uses": 3,
-   "recent_uses": 1,
+   "recent_uses": 0,
    "lingq_status": "familiar",
    "needs_review": false
   },
@@ -2055,8 +2091,8 @@
   },
   "kočičce": {
    "first_episode": "s02/003",
-   "total_uses": 1,
-   "recent_uses": 0,
+   "total_uses": 2,
+   "recent_uses": 1,
    "lingq_status": "known",
    "needs_review": false
   },
@@ -2069,8 +2105,8 @@
   },
   "nosit": {
    "first_episode": "s02/003",
-   "total_uses": 8,
-   "recent_uses": 2,
+   "total_uses": 9,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -2083,8 +2119,8 @@
   },
   "potřebovat": {
    "first_episode": "s02/003",
-   "total_uses": 9,
-   "recent_uses": 3,
+   "total_uses": 13,
+   "recent_uses": 2,
    "lingq_status": "familiar",
    "needs_review": false
   },
@@ -2097,14 +2133,14 @@
   },
   "vypadat": {
    "first_episode": "s02/003",
-   "total_uses": 8,
-   "recent_uses": 0,
+   "total_uses": 9,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
   "čistý": {
    "first_episode": "s02/003",
-   "total_uses": 9,
+   "total_uses": 10,
    "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
@@ -2119,16 +2155,16 @@
   "špinavý": {
    "first_episode": "s02/003",
    "total_uses": 7,
-   "recent_uses": 3,
+   "recent_uses": 0,
    "lingq_status": "known",
    "needs_review": false
   },
   "žádný": {
    "first_episode": "s02/003",
-   "total_uses": 11,
+   "total_uses": 14,
    "recent_uses": 1,
    "lingq_status": "new1",
-   "needs_review": true
+   "needs_review": false
   },
   "dřevo": {
    "first_episode": "s02/004",
@@ -2146,36 +2182,36 @@
   },
   "nikde": {
    "first_episode": "s02/004",
-   "total_uses": 3,
+   "total_uses": 4,
    "recent_uses": 1,
    "lingq_status": "familiar",
    "needs_review": false
   },
   "pozdě": {
    "first_episode": "s02/004",
-   "total_uses": 3,
-   "recent_uses": 0,
+   "total_uses": 4,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
   "přinést": {
    "first_episode": "s02/004",
    "total_uses": 19,
-   "recent_uses": 3,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": false
   },
   "sníst": {
    "first_episode": "s02/004",
    "total_uses": 58,
-   "recent_uses": 1,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": false
   },
   "dostat": {
    "first_episode": "s02/005",
-   "total_uses": 5,
-   "recent_uses": 2,
+   "total_uses": 6,
+   "recent_uses": 1,
    "lingq_status": "familiar",
    "needs_review": false
   },
@@ -2230,8 +2266,8 @@
   },
   "utíkat": {
    "first_episode": "s02/005",
-   "total_uses": 5,
-   "recent_uses": 0,
+   "total_uses": 7,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -2265,15 +2301,15 @@
   },
   "myš": {
    "first_episode": "s02/006",
-   "total_uses": 7,
-   "recent_uses": 0,
+   "total_uses": 8,
+   "recent_uses": 1,
    "lingq_status": "known",
    "needs_review": false
   },
   "nechat": {
    "first_episode": "s02/006",
-   "total_uses": 7,
-   "recent_uses": 3,
+   "total_uses": 8,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -2335,29 +2371,29 @@
   },
   "zůstat": {
    "first_episode": "s02/006",
-   "total_uses": 9,
+   "total_uses": 11,
    "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
   "dovnitř": {
    "first_episode": "s02/007",
-   "total_uses": 4,
-   "recent_uses": 0,
+   "total_uses": 6,
+   "recent_uses": 2,
    "lingq_status": "new1",
    "needs_review": true
   },
   "držet": {
    "first_episode": "s02/007",
-   "total_uses": 4,
+   "total_uses": 8,
    "recent_uses": 2,
    "lingq_status": "new1",
    "needs_review": true
   },
   "kousek": {
    "first_episode": "s02/007",
-   "total_uses": 5,
-   "recent_uses": 3,
+   "total_uses": 9,
+   "recent_uses": 4,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -2370,8 +2406,8 @@
   },
   "skočit": {
    "first_episode": "s02/007",
-   "total_uses": 3,
-   "recent_uses": 1,
+   "total_uses": 5,
+   "recent_uses": 2,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -2412,7 +2448,7 @@
   },
   "jediný": {
    "first_episode": "s02/008",
-   "total_uses": 1,
+   "total_uses": 2,
    "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
@@ -2434,7 +2470,7 @@
   "plot": {
    "first_episode": "s02/008",
    "total_uses": 11,
-   "recent_uses": 3,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -2454,8 +2490,8 @@
   },
   "smích": {
    "first_episode": "s02/008",
-   "total_uses": 2,
-   "recent_uses": 1,
+   "total_uses": 4,
+   "recent_uses": 2,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -2468,14 +2504,14 @@
   },
   "ubrus": {
    "first_episode": "s02/008",
-   "total_uses": 7,
-   "recent_uses": 1,
+   "total_uses": 9,
+   "recent_uses": 2,
    "lingq_status": "new1",
    "needs_review": true
   },
   "usmát": {
    "first_episode": "s02/008",
-   "total_uses": 6,
+   "total_uses": 10,
    "recent_uses": 2,
    "lingq_status": "new1",
    "needs_review": true
@@ -2489,8 +2525,8 @@
   },
   "vlastně": {
    "first_episode": "s02/008",
-   "total_uses": 2,
-   "recent_uses": 0,
+   "total_uses": 3,
+   "recent_uses": 1,
    "lingq_status": "familiar",
    "needs_review": false
   },
@@ -2510,7 +2546,7 @@
   },
   "chytit": {
    "first_episode": "s02/009",
-   "total_uses": 2,
+   "total_uses": 3,
    "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
@@ -2525,14 +2561,14 @@
   "nést": {
    "first_episode": "s02/009",
    "total_uses": 8,
-   "recent_uses": 5,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "odejít": {
    "first_episode": "s02/009",
-   "total_uses": 4,
-   "recent_uses": 0,
+   "total_uses": 8,
+   "recent_uses": 4,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -2545,8 +2581,8 @@
   },
   "přímo": {
    "first_episode": "s02/009",
-   "total_uses": 1,
-   "recent_uses": 0,
+   "total_uses": 2,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -2566,22 +2602,22 @@
   },
   "svítit": {
    "first_episode": "s02/009",
-   "total_uses": 3,
-   "recent_uses": 1,
+   "total_uses": 6,
+   "recent_uses": 3,
    "lingq_status": "new1",
    "needs_review": true
   },
   "vlastní": {
    "first_episode": "s02/009",
-   "total_uses": 2,
-   "recent_uses": 0,
+   "total_uses": 3,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
   "žít": {
    "first_episode": "s02/009",
-   "total_uses": 5,
-   "recent_uses": 1,
+   "total_uses": 6,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -2594,15 +2630,15 @@
   },
   "hlídat": {
    "first_episode": "s02/010",
-   "total_uses": 2,
-   "recent_uses": 0,
+   "total_uses": 5,
+   "recent_uses": 3,
    "lingq_status": "new1",
    "needs_review": true
   },
   "hodit": {
    "first_episode": "s02/010",
-   "total_uses": 1,
-   "recent_uses": 0,
+   "total_uses": 6,
+   "recent_uses": 4,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -2629,22 +2665,22 @@
   },
   "sednout": {
    "first_episode": "s02/010",
-   "total_uses": 9,
-   "recent_uses": 3,
+   "total_uses": 14,
+   "recent_uses": 4,
    "lingq_status": "new1",
-   "needs_review": true
+   "needs_review": false
   },
   "tentokrát": {
    "first_episode": "s02/010",
-   "total_uses": 6,
-   "recent_uses": 0,
+   "total_uses": 11,
+   "recent_uses": 4,
    "lingq_status": "new1",
    "needs_review": true
   },
   "ticho": {
    "first_episode": "s02/010",
-   "total_uses": 2,
-   "recent_uses": 0,
+   "total_uses": 5,
+   "recent_uses": 2,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -2657,8 +2693,8 @@
   },
   "zavřít": {
    "first_episode": "s02/010",
-   "total_uses": 2,
-   "recent_uses": 0,
+   "total_uses": 8,
+   "recent_uses": 6,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -2678,8 +2714,8 @@
   },
   "dvanáct": {
    "first_episode": "s02/011",
-   "total_uses": 8,
-   "recent_uses": 2,
+   "total_uses": 11,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -2741,8 +2777,8 @@
   },
   "nad": {
    "first_episode": "s02/011",
-   "total_uses": 7,
-   "recent_uses": 2,
+   "total_uses": 10,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -2762,15 +2798,15 @@
   },
   "sníh": {
    "first_episode": "s02/011",
-   "total_uses": 16,
-   "recent_uses": 0,
+   "total_uses": 22,
+   "recent_uses": 6,
    "lingq_status": "new1",
    "needs_review": false
   },
   "věřit": {
    "first_episode": "s02/011",
-   "total_uses": 2,
-   "recent_uses": 0,
+   "total_uses": 5,
+   "recent_uses": 2,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -2790,8 +2826,8 @@
   },
   "dokud": {
    "first_episode": "s02/012",
-   "total_uses": 2,
-   "recent_uses": 0,
+   "total_uses": 3,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -2825,8 +2861,8 @@
   },
   "tráva": {
    "first_episode": "s02/012",
-   "total_uses": 7,
-   "recent_uses": 5,
+   "total_uses": 8,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -2839,8 +2875,8 @@
   },
   "zmizet": {
    "first_episode": "s02/012",
-   "total_uses": 3,
-   "recent_uses": 0,
+   "total_uses": 4,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -2860,50 +2896,50 @@
   },
   "kabát": {
    "first_episode": "s02/013",
-   "total_uses": 3,
+   "total_uses": 4,
    "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "klid": {
    "first_episode": "s02/013",
-   "total_uses": 1,
-   "recent_uses": 0,
+   "total_uses": 2,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
   "ostatní": {
    "first_episode": "s02/013",
-   "total_uses": 4,
-   "recent_uses": 3,
+   "total_uses": 5,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
   "pochopit": {
    "first_episode": "s02/013",
    "total_uses": 2,
-   "recent_uses": 1,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "tolik": {
    "first_episode": "s02/013",
-   "total_uses": 2,
-   "recent_uses": 0,
+   "total_uses": 3,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
   "vysoko": {
    "first_episode": "s02/013",
-   "total_uses": 2,
-   "recent_uses": 1,
+   "total_uses": 5,
+   "recent_uses": 3,
    "lingq_status": "known",
    "needs_review": false
   },
   "zapomenout": {
    "first_episode": "s02/013",
    "total_uses": 2,
-   "recent_uses": 1,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -2923,8 +2959,8 @@
   },
   "bydlet": {
    "first_episode": "s02/014",
-   "total_uses": 1,
-   "recent_uses": 0,
+   "total_uses": 2,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
@@ -2993,15 +3029,15 @@
   },
   "přece": {
    "first_episode": "s02/014",
-   "total_uses": 1,
-   "recent_uses": 0,
+   "total_uses": 2,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
   "přemýšlet": {
    "first_episode": "s02/014",
    "total_uses": 2,
-   "recent_uses": 1,
+   "recent_uses": 0,
    "lingq_status": "familiar",
    "needs_review": false
   },
@@ -3029,90 +3065,90 @@
   "jinak": {
    "first_episode": "s02/015",
    "total_uses": 1,
-   "recent_uses": 1,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "lhát": {
    "first_episode": "s02/015",
    "total_uses": 1,
-   "recent_uses": 1,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "možnost": {
    "first_episode": "s02/015",
    "total_uses": 1,
-   "recent_uses": 1,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "nespal": {
    "first_episode": "s02/015",
    "total_uses": 1,
-   "recent_uses": 1,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "oběd": {
    "first_episode": "s02/015",
    "total_uses": 1,
-   "recent_uses": 1,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "prý": {
    "first_episode": "s02/015",
    "total_uses": 1,
-   "recent_uses": 1,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "přivést": {
    "first_episode": "s02/015",
    "total_uses": 2,
-   "recent_uses": 2,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "směješ": {
    "first_episode": "s02/015",
    "total_uses": 1,
-   "recent_uses": 1,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "uvařit": {
    "first_episode": "s02/015",
    "total_uses": 2,
-   "recent_uses": 2,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "dvakrát": {
    "first_episode": "s02/016",
    "total_uses": 1,
-   "recent_uses": 1,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "košile": {
    "first_episode": "s02/016",
-   "total_uses": 12,
-   "recent_uses": 12,
+   "total_uses": 13,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": false
   },
   "košilka": {
    "first_episode": "s02/016",
    "total_uses": 4,
-   "recent_uses": 4,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "nahoře": {
    "first_episode": "s02/016",
-   "total_uses": 2,
+   "total_uses": 5,
    "recent_uses": 2,
    "lingq_status": "new1",
    "needs_review": true
@@ -3120,209 +3156,209 @@
   "nikam": {
    "first_episode": "s02/016",
    "total_uses": 1,
-   "recent_uses": 1,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "ponožka": {
    "first_episode": "s02/016",
    "total_uses": 6,
-   "recent_uses": 6,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "pyšný": {
    "first_episode": "s02/016",
-   "total_uses": 3,
-   "recent_uses": 3,
+   "total_uses": 4,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
   "umýt": {
    "first_episode": "s02/016",
    "total_uses": 2,
-   "recent_uses": 2,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "šňůra": {
    "first_episode": "s02/016",
    "total_uses": 7,
-   "recent_uses": 7,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "havran": {
    "first_episode": "s02/017",
-   "total_uses": 9,
-   "recent_uses": 9,
+   "total_uses": 10,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
   "lehký": {
    "first_episode": "s02/017",
    "total_uses": 2,
-   "recent_uses": 2,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "loď": {
    "first_episode": "s02/017",
    "total_uses": 1,
-   "recent_uses": 1,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "mravenec": {
    "first_episode": "s02/017",
    "total_uses": 8,
-   "recent_uses": 8,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "neumřel": {
    "first_episode": "s02/017",
    "total_uses": 1,
-   "recent_uses": 1,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "ostrov": {
    "first_episode": "s02/017",
    "total_uses": 2,
-   "recent_uses": 2,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "pěšky": {
    "first_episode": "s02/017",
    "total_uses": 2,
-   "recent_uses": 2,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "stovka": {
    "first_episode": "s02/017",
    "total_uses": 1,
-   "recent_uses": 1,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "umíraly": {
    "first_episode": "s02/017",
    "total_uses": 1,
-   "recent_uses": 1,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "umřít": {
    "first_episode": "s02/017",
-   "total_uses": 6,
-   "recent_uses": 6,
+   "total_uses": 7,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "zabít": {
    "first_episode": "s02/017",
    "total_uses": 2,
-   "recent_uses": 2,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "zavolat": {
    "first_episode": "s02/017",
-   "total_uses": 3,
-   "recent_uses": 3,
+   "total_uses": 4,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "kapka": {
    "first_episode": "s02/018",
    "total_uses": 2,
-   "recent_uses": 2,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "láhev": {
    "first_episode": "s02/018",
    "total_uses": 3,
-   "recent_uses": 3,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "moucha": {
    "first_episode": "s02/018",
    "total_uses": 8,
-   "recent_uses": 8,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "odletět": {
    "first_episode": "s02/018",
-   "total_uses": 2,
-   "recent_uses": 2,
+   "total_uses": 3,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
   "pavouk": {
    "first_episode": "s02/018",
    "total_uses": 4,
-   "recent_uses": 4,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "perla": {
    "first_episode": "s02/018",
-   "total_uses": 5,
-   "recent_uses": 5,
+   "total_uses": 6,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "počítat": {
    "first_episode": "s02/018",
    "total_uses": 1,
-   "recent_uses": 1,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "prsten": {
    "first_episode": "s02/018",
-   "total_uses": 5,
-   "recent_uses": 5,
+   "total_uses": 6,
+   "recent_uses": 1,
    "lingq_status": "new1",
    "needs_review": true
   },
   "spadnout": {
    "first_episode": "s02/018",
-   "total_uses": 2,
-   "recent_uses": 2,
+   "total_uses": 5,
+   "recent_uses": 3,
    "lingq_status": "new1",
    "needs_review": true
   },
   "živý": {
    "first_episode": "s02/018",
-   "total_uses": 14,
-   "recent_uses": 14,
+   "total_uses": 16,
+   "recent_uses": 2,
    "lingq_status": "new1",
    "needs_review": false
   },
   "svatba": {
    "first_episode": "s02/019",
    "total_uses": 1,
-   "recent_uses": 1,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "tělo": {
    "first_episode": "s02/019",
-   "total_uses": 3,
-   "recent_uses": 3,
+   "total_uses": 5,
+   "recent_uses": 2,
    "lingq_status": "new1",
    "needs_review": true
   },
   "ucho": {
    "first_episode": "s02/019",
-   "total_uses": 1,
+   "total_uses": 2,
    "recent_uses": 1,
    "lingq_status": "familiar",
    "needs_review": false
@@ -3330,26 +3366,544 @@
   "useknout": {
    "first_episode": "s02/019",
    "total_uses": 3,
-   "recent_uses": 3,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "vézt": {
    "first_episode": "s02/019",
    "total_uses": 1,
-   "recent_uses": 1,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "zachránit": {
    "first_episode": "s02/019",
    "total_uses": 1,
-   "recent_uses": 1,
+   "recent_uses": 0,
    "lingq_status": "new1",
    "needs_review": true
   },
   "šátek": {
    "first_episode": "s02/019",
+   "total_uses": 11,
+   "recent_uses": 9,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "bledý": {
+   "first_episode": "s02/020",
+   "total_uses": 7,
+   "recent_uses": 4,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "klíč": {
+   "first_episode": "s02/020",
+   "total_uses": 2,
+   "recent_uses": 0,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "kouzelník": {
+   "first_episode": "s02/020",
+   "total_uses": 1,
+   "recent_uses": 0,
+   "lingq_status": "known",
+   "needs_review": false
+  },
+  "látka": {
+   "first_episode": "s02/020",
+   "total_uses": 6,
+   "recent_uses": 2,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "obraz": {
+   "first_episode": "s02/020",
+   "total_uses": 13,
+   "recent_uses": 3,
+   "lingq_status": "new1",
+   "needs_review": false
+  },
+  "potichu": {
+   "first_episode": "s02/020",
+   "total_uses": 4,
+   "recent_uses": 3,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "shledaná": {
+   "first_episode": "s02/020",
+   "total_uses": 1,
+   "recent_uses": 0,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "stříbrný": {
+   "first_episode": "s02/020",
+   "total_uses": 1,
+   "recent_uses": 0,
+   "lingq_status": "known",
+   "needs_review": false
+  },
+  "tvář": {
+   "first_episode": "s02/020",
+   "total_uses": 2,
+   "recent_uses": 0,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "ukázat": {
+   "first_episode": "s02/020",
+   "total_uses": 4,
+   "recent_uses": 2,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "vybrat": {
+   "first_episode": "s02/020",
+   "total_uses": 2,
+   "recent_uses": 0,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "změnit": {
+   "first_episode": "s02/020",
+   "total_uses": 2,
+   "recent_uses": 0,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "zrovna": {
+   "first_episode": "s02/020",
+   "total_uses": 1,
+   "recent_uses": 0,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "úplně": {
+   "first_episode": "s02/020",
+   "total_uses": 1,
+   "recent_uses": 0,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "řetěz": {
+   "first_episode": "s02/020",
+   "total_uses": 2,
+   "recent_uses": 0,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "železný": {
+   "first_episode": "s02/020",
+   "total_uses": 11,
+   "recent_uses": 8,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "dojít": {
+   "first_episode": "s02/021",
+   "total_uses": 1,
+   "recent_uses": 0,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "hnízdo": {
+   "first_episode": "s02/021",
+   "total_uses": 2,
+   "recent_uses": 0,
+   "lingq_status": "unknown",
+   "needs_review": true
+  },
+  "kulatý": {
+   "first_episode": "s02/021",
+   "total_uses": 3,
+   "recent_uses": 1,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "natáhnout": {
+   "first_episode": "s02/021",
+   "total_uses": 5,
+   "recent_uses": 3,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "neutíkal": {
+   "first_episode": "s02/021",
+   "total_uses": 1,
+   "recent_uses": 0,
+   "lingq_status": "unknown",
+   "needs_review": true
+  },
+  "otočit": {
+   "first_episode": "s02/021",
+   "total_uses": 2,
+   "recent_uses": 1,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "ptačí": {
+   "first_episode": "s02/021",
+   "total_uses": 1,
+   "recent_uses": 0,
+   "lingq_status": "known",
+   "needs_review": false
+  },
+  "raději": {
+   "first_episode": "s02/021",
+   "total_uses": 1,
+   "recent_uses": 0,
+   "lingq_status": "familiar",
+   "needs_review": false
+  },
+  "skvělý": {
+   "first_episode": "s02/021",
+   "total_uses": 1,
+   "recent_uses": 0,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "takhle": {
+   "first_episode": "s02/021",
+   "total_uses": 1,
+   "recent_uses": 0,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "umět": {
+   "first_episode": "s02/021",
+   "total_uses": 6,
+   "recent_uses": 1,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "vajíčko": {
+   "first_episode": "s02/021",
+   "total_uses": 1,
+   "recent_uses": 0,
+   "lingq_status": "known",
+   "needs_review": false
+  },
+  "široký": {
+   "first_episode": "s02/021",
+   "total_uses": 2,
+   "recent_uses": 0,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "hýbat": {
+   "first_episode": "s02/022",
+   "total_uses": 3,
+   "recent_uses": 3,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "kamenný": {
+   "first_episode": "s02/022",
+   "total_uses": 2,
+   "recent_uses": 2,
+   "lingq_status": "known",
+   "needs_review": false
+  },
+  "nevidíš": {
+   "first_episode": "s02/022",
+   "total_uses": 1,
+   "recent_uses": 1,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "obruč": {
+   "first_episode": "s02/022",
+   "total_uses": 5,
+   "recent_uses": 5,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "rozbít": {
+   "first_episode": "s02/022",
+   "total_uses": 4,
+   "recent_uses": 4,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "sto": {
+   "first_episode": "s02/022",
+   "total_uses": 2,
+   "recent_uses": 2,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "vejít": {
+   "first_episode": "s02/022",
+   "total_uses": 1,
+   "recent_uses": 1,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "vypít": {
+   "first_episode": "s02/022",
+   "total_uses": 1,
+   "recent_uses": 1,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "vést": {
+   "first_episode": "s02/022",
+   "total_uses": 1,
+   "recent_uses": 1,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "vždyť": {
+   "first_episode": "s02/022",
+   "total_uses": 1,
+   "recent_uses": 1,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "ztratit": {
+   "first_episode": "s02/022",
+   "total_uses": 1,
+   "recent_uses": 1,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "balíček": {
+   "first_episode": "s02/023",
+   "total_uses": 2,
+   "recent_uses": 2,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "brát": {
+   "first_episode": "s02/023",
+   "total_uses": 1,
+   "recent_uses": 1,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "ničit": {
+   "first_episode": "s02/023",
+   "total_uses": 1,
+   "recent_uses": 1,
+   "lingq_status": "unknown",
+   "needs_review": true
+  },
+  "přesně": {
+   "first_episode": "s02/023",
+   "total_uses": 2,
+   "recent_uses": 2,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "správně": {
+   "first_episode": "s02/023",
+   "total_uses": 1,
+   "recent_uses": 1,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "stromeček": {
+   "first_episode": "s02/023",
+   "total_uses": 11,
+   "recent_uses": 11,
+   "lingq_status": "known",
+   "needs_review": false
+  },
+  "svíčka": {
+   "first_episode": "s02/023",
+   "total_uses": 1,
+   "recent_uses": 1,
+   "lingq_status": "familiar",
+   "needs_review": false
+  },
+  "tajemství": {
+   "first_episode": "s02/023",
+   "total_uses": 1,
+   "recent_uses": 1,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "veverka": {
+   "first_episode": "s02/023",
+   "total_uses": 2,
+   "recent_uses": 2,
+   "lingq_status": "known",
+   "needs_review": false
+  },
+  "viset": {
+   "first_episode": "s02/023",
+   "total_uses": 1,
+   "recent_uses": 1,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "větev": {
+   "first_episode": "s02/023",
+   "total_uses": 2,
+   "recent_uses": 2,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "zapálit": {
+   "first_episode": "s02/023",
+   "total_uses": 1,
+   "recent_uses": 1,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "zticha": {
+   "first_episode": "s02/023",
+   "total_uses": 2,
+   "recent_uses": 2,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "dub": {
+   "first_episode": "s02/024",
+   "total_uses": 3,
+   "recent_uses": 3,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "odtud": {
+   "first_episode": "s02/024",
+   "total_uses": 4,
+   "recent_uses": 4,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "prasknout": {
+   "first_episode": "s02/024",
+   "total_uses": 3,
+   "recent_uses": 3,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "probudit": {
+   "first_episode": "s02/024",
+   "total_uses": 3,
+   "recent_uses": 3,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "prásk": {
+   "first_episode": "s02/024",
+   "total_uses": 2,
+   "recent_uses": 2,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "půlnoc": {
+   "first_episode": "s02/024",
+   "total_uses": 3,
+   "recent_uses": 3,
+   "lingq_status": "known",
+   "needs_review": false
+  },
+  "roh": {
+   "first_episode": "s02/024",
+   "total_uses": 1,
+   "recent_uses": 1,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "snít": {
+   "first_episode": "s02/024",
+   "total_uses": 1,
+   "recent_uses": 1,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "žalud": {
+   "first_episode": "s02/024",
+   "total_uses": 4,
+   "recent_uses": 4,
+   "lingq_status": "unknown",
+   "needs_review": true
+  },
+  "hrnek": {
+   "first_episode": "s02/025",
+   "total_uses": 1,
+   "recent_uses": 1,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "královna": {
+   "first_episode": "s02/025",
+   "total_uses": 1,
+   "recent_uses": 1,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "potřást": {
+   "first_episode": "s02/025",
+   "total_uses": 1,
+   "recent_uses": 1,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "připravený": {
+   "first_episode": "s02/025",
+   "total_uses": 1,
+   "recent_uses": 1,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "skála": {
+   "first_episode": "s02/025",
+   "total_uses": 3,
+   "recent_uses": 3,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "těžký": {
+   "first_episode": "s02/025",
+   "total_uses": 4,
+   "recent_uses": 4,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "uvnitř": {
+   "first_episode": "s02/025",
+   "total_uses": 1,
+   "recent_uses": 1,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "vzhůru": {
+   "first_episode": "s02/025",
+   "total_uses": 1,
+   "recent_uses": 1,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "dno": {
+   "first_episode": "s02/026",
+   "total_uses": 4,
+   "recent_uses": 4,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "mušle": {
+   "first_episode": "s02/026",
+   "total_uses": 5,
+   "recent_uses": 5,
+   "lingq_status": "unknown",
+   "needs_review": true
+  },
+  "navíc": {
+   "first_episode": "s02/026",
+   "total_uses": 1,
+   "recent_uses": 1,
+   "lingq_status": "new1",
+   "needs_review": true
+  },
+  "plný": {
+   "first_episode": "s02/026",
    "total_uses": 2,
    "recent_uses": 2,
    "lingq_status": "new1",
@@ -3358,7 +3912,7 @@
  },
  "readers_per_stage": {
   "s01": 16,
-  "s02": 19
+  "s02": 26
  },
  "target_skip": [
   "bůh",
