@@ -663,5 +663,89 @@
   "sentence": "Děti spí. Konečně je **ticho**.",
   "en": "The kids are asleep. Finally it's quiet.",
   "note": "ticho = silence, quiet"
+ },
+ {
+  "id": "ukážu",
+  "form": "ukážu",
+  "sentence": "Pojď sem, něco ti **ukážu**. Ne, není to další pavouk.",
+  "en": "Come here, I'll show you something. No, it's not another spider.",
+  "note": "ukázat = to show"
+ },
+ {
+  "id": "změnit",
+  "form": "změnit",
+  "sentence": "Plán se zase **změnil**. Jdeme ven až zítra.",
+  "en": "The plan changed again. We're going out tomorrow instead.",
+  "note": "změnit = to change"
+ },
+ {
+  "id": "věřit",
+  "form": "věřit",
+  "sentence": "**Věř** mi, ta polévka je lepší, než vypadá.",
+  "en": "Trust me, that soup is better than it looks.",
+  "note": "věřit = to believe, trust"
+ },
+ {
+  "id": "probudil",
+  "form": "probudil",
+  "sentence": "Ráno mě **probudil** kos na střeše. V pět!",
+  "en": "In the morning a blackbird on the roof woke me up. At five!",
+  "note": "probudit (se) = to wake (up)"
+ },
+ {
+  "id": "těžký",
+  "form": "těžký",
+  "sentence": "Ta taška je moc **těžká**. Co v ní máš, kameny?",
+  "en": "That bag is too heavy. What have you got in it, rocks?",
+  "note": "těžký = heavy, hard"
+ },
+ {
+  "id": "ztratil",
+  "form": "ztratil",
+  "sentence": "Zase jsem **ztratil** klíče. Jsou v lednici?",
+  "en": "I lost my keys again. Are they in the fridge?",
+  "note": "ztratit = to lose"
+ },
+ {
+  "id": "rozbil",
+  "form": "rozbil",
+  "sentence": "Kdo **rozbil** můj hrnek? Kočka se tváří nevinně.",
+  "en": "Who broke my mug? The cat is looking innocent.",
+  "note": "rozbít = to break"
+ },
+ {
+  "id": "úplně",
+  "form": "úplně",
+  "sentence": "Jsem **úplně** mokrý. Prší jako v pohádce.",
+  "en": "I'm completely wet. It's raining like in a fairy tale.",
+  "note": "úplně = completely"
+ },
+ {
+  "id": "přesně",
+  "form": "přesně",
+  "sentence": "Přišel **přesně** v osm. To se nestává.",
+  "en": "He came at exactly eight. That doesn't happen.",
+  "note": "přesně = exactly"
+ },
+ {
+  "id": "takhle",
+  "form": "takhle",
+  "sentence": "**Takhle** se to dělá. Vidíš? Je to snadné.",
+  "en": "This is how it's done. See? It's easy.",
+  "note": "takhle = like this"
+ },
+ {
+  "id": "odtud",
+  "form": "odtud",
+  "sentence": "Jak je to daleko **odtud**? Pěšky nebo autem?",
+  "en": "How far is it from here? On foot or by car?",
+  "note": "odtud = from here"
+ },
+ {
+  "id": "hýbat",
+  "form": "nehýbej",
+  "sentence": "**Nehýbej** se! Na ruce máš včelu.",
+  "en": "Don't move! There's a bee on your hand.",
+  "note": "hýbat se = to move"
  }
 ]
