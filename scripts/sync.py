@@ -32,7 +32,7 @@ lookups = [w for w in lookups if w.lower() not in {s.lower() for s in skip}]
 print('Newly known: ', ', '.join(sec.get('K+', [])) or '-')
 print('Un-known\'d:  ', ', '.join(sec.get('K-', [])) or '-')
 print('Looked up:   ', ', '.join(lookups) or '-')
-print('Still sticky in read lessons:', ', '.join(x.rpartition('=')[0] for x in sec.get('U', []) if not x.endswith('=-1')) or '-')
+print('Sticky changes:', len(sec.get('U', [])) + len(sec.get('U+', [])), 'new/changed,', len(sec.get('U-', [])), 'gone')
 print('Reading:     ', ', '.join(r for r in sec.get('R', []) if float(r.split(':')[1]) > 0) or '-')
 if '--no-commit' not in sys.argv:
     run('git', 'add', '-A')

@@ -18,7 +18,10 @@ Delta format (one line per section):
   K+ / K-  word,...            newly known / no longer known forms
   N  term=status,...           new cards since last sync (= lookups)
   U  term=status,...           words in lessons Adam has READ that are still not known
-                               (API status 0-2 = LingQ 1-3) -> the sticky words
+                               (API status 0-2 = LingQ 1-3) -> the sticky words.
+                               Only sent in full when the browser has no 'czr_U' copy;
+                               otherwise  U+ term=status,... (new/changed) and U- term,...
+                               (gone) - keeps the delta short. Full list: data/lingq/sticky_forms.json
   R  NNN:readTimes:lingqs,...  per-lesson reading record for the course
   M  <max card pk>   T <UTC timestamp>
 """
@@ -48,7 +51,10 @@ for(const {{l,w,s}} of data){{ const rt=Math.round((s.readTimes||0)*10)/10, read
   for(const x of Object.values(w.words||{{}})){{ if(x.status==='card'){{const c=w.cards[x.cardId]; if(c && c.status<3) U.set(c.term,c.status);}}
     else if(x.status==='new') U.set(x.text,-1); }} }}
 const T=new Date().toISOString().slice(0,19);
-window._syncCommit=()=>{{localStorage.setItem('czr_known_baseline',JSON.stringify(kw));localStorage.setItem('czr_known_baseline_date',T);return 'baseline '+kw.length}};
-const out=['K+ '+kp.join(','),'K- '+km.join(','),'N '+nw.join(','),'U '+[...U].map(([t,s])=>t+'='+s).join(','),'R '+R.join(','),'M '+mx,'T '+T].join('\\n');
+window._syncCommit=()=>{{localStorage.setItem('czr_known_baseline',JSON.stringify(kw));localStorage.setItem('czr_known_baseline_date',T);localStorage.setItem('czr_U',JSON.stringify(Object.fromEntries(U)));return 'baseline '+kw.length}};
+const PU=JSON.parse(localStorage.getItem('czr_U')||'null');
+let ul; if(!PU) ul='U '+[...U].map(([t,s])=>t+'='+s).join(',');
+else {{ const up=[...U].filter(([t,s])=>PU[t]!==s).map(([t,s])=>t+'='+s), um=Object.keys(PU).filter(t=>!U.has(t)); ul='U+ '+up.join(',')+'\\nU- '+um.join(','); }}
+const out=['K+ '+kp.join(','),'K- '+km.join(','),'N '+nw.join(','),ul,'R '+R.join(','),'M '+mx,'T '+T].join('\\n');
 window._syncOut=out; return out.length>1500 ? 'LONG '+out.length+' - read window._syncOut in slices' : out;
 }})()""")

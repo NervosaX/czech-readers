@@ -24,7 +24,7 @@ json.dump(known, open(kp_, 'w', encoding='utf8'), ensure_ascii=False)
 cards = json.load(open(cp_, encoding='utf8'))
 idx = {c['term']: c for c in cards}
 looked_up = []
-for key in ('C', 'N', 'U'):
+for key in ('C', 'N', 'U', 'U+'):
     for item in split(sec.get(key, '')):
         term, _, st = item.rpartition('=')
         if int(st) < 0: continue  # never-seen word in a read lesson (blue) - no card
@@ -36,9 +36,15 @@ json.dump(cards, open(cp_, 'w', encoding='utf8'), ensure_ascii=False)
 L = json.load(open(lp, encoding='utf8'))
 L['lingq']['max_card_pk'] = int(sec['M']); L['lingq']['last_sync_utc'] = sec['T']; L['lingq']['last_sync'] = sec['T'][:10]
 L['lingq']['looked_up_last_sync'] = looked_up
-if 'U' in sec:
+sfp = os.path.join(ROOT, 'data/lingq/sticky_forms.json')
+if 'U' in sec or 'U+' in sec or 'U-' in sec:
     import simplemma
-    sticky = sorted({simplemma.lemmatize(x.rpartition('=')[0].lower(), lang='cs') for x in split(sec['U'])})
+    forms = {} if 'U' in sec or not os.path.exists(sfp) else json.load(open(sfp, encoding='utf8'))
+    for x in split(sec.get('U', '')) + split(sec.get('U+', '')):
+        t_, _, s_ = x.rpartition('='); forms[t_] = int(s_)
+    for t_ in split(sec.get('U-', '')): forms.pop(t_, None)
+    json.dump(forms, open(sfp, 'w', encoding='utf8'), ensure_ascii=False, indent=0, sort_keys=True)
+    sticky = sorted({simplemma.lemmatize(t_.lower(), lang='cs') for t_ in forms})
     L['lingq']['sticky_in_read_lessons'] = sticky
 if 'R' in sec:
     L['lingq']['reading'] = {r.split(':')[0]: {'read_times': round(float(r.split(':')[1]), 1), 'lookups': int(r.split(':')[2])}
